@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .input { @apply w-full p-2 border rounded focus:ring-2 focus:ring-blue-500 outline-none; }
+    .btn-primary { @apply bg-blue-600 hover:bg-blue-700 text-white p-2 rounded transition-colors; }
+    .card { @apply bg-white shadow-md p-6 rounded-lg border border-gray-100; }
+}
+
+body {
+    @apply bg-gray-50 min-h-screen text-gray-900;
+}
